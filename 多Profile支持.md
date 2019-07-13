@@ -1,5 +1,3 @@
-# 多Profile支持
-
 Maven + Spring boot 可以在打包时确定运行环境，以支持同一套代码在不同环境中使用不同配置的目的
 
 ## Maven 多 Profile

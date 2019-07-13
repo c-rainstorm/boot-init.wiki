@@ -1,13 +1,11 @@
-# HOME
-
 Welcome to the boot-init wiki!
 
 ## 通用约定
 
 1. 入参、响应日志打印、绑定异常处理，业务/系统异常统一由 AOP 处理
-1. `Controller` 层只进行响应封装。
-1. `Controller` 层响应统一使用 `Response` 体系。
-1. `Service` 层只进行业务逻辑处理，有业务异常直接抛出 `CommonBizException` 交由 AOP 层处理。
+2. `Controller` 层只进行响应封装。
+3. `Controller` 层响应统一使用 `Response` 体系。
+4. `Service` 层只进行业务逻辑处理，有业务异常直接抛出 `CommonBizException` 交由 AOP 层处理。
 
 - [Controller AOP](./Controller-AOP.md)
 
